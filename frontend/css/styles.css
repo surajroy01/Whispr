@@ -790,6 +790,8 @@ body {
 
 .form-group {
   margin-bottom: 1rem;
+  display: flex;
+  justify-content: right;
 }
 
 .form-group label {
