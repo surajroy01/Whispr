@@ -791,7 +791,7 @@ body {
 .form-group {
   margin-bottom: 1rem;
   display: flex;
-  justify-content: right;
+  justify-content: left;
 }
 
 .form-group label {
