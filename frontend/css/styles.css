@@ -812,8 +812,13 @@ body {
   font-family: inherit;
 }
 
-#group-member-select{
-  align-items: baseline;
+.member-select {
+    max-height: 150px;
+    overflow-y: auto;
+    display: flex;
+    justify-content: left;
+    flex-direction: column;
+    align-items: flex-start;
 }
 .profile-avatar-edit {
   text-align: center;
