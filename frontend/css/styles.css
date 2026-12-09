@@ -812,6 +812,9 @@ body {
   font-family: inherit;
 }
 
+#group-member-select{
+  align-items: baseline;
+}
 .profile-avatar-edit {
   text-align: center;
   margin-bottom: 1.5rem;
